@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LIFT TAXI — reliable taxi, airport transfer and private hire services by Lift Holdings (Pvt) Ltd.">
+<title>LIFT TAXI — Lift Holdings (Pvt) Ltd</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+:root{--bg:#070707;--surface:#101010;--card:#141414;--line:#292929;--white:#fff;--muted:#a1a1aa;--dim:#71717a;--orange:#ff5500;--orange2:#ff702e;--display:'Anton',Impact,sans-serif;--body:'Inter',Arial,sans-serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--white);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+a{color:inherit}.container{width:min(1180px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080808ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-logo{display:block;width:88px;height:88px;max-height:none;object-fit:contain;border-radius:8px}.brand-mark{width:39px;height:39px;display:grid;place-items:center;background:var(--orange);color:#000;font:26px var(--display)}
+.brand strong{display:block;font:22px var(--display);letter-spacing:.06em;line-height:1.1}.brand small{font:9px var(--mono);letter-spacing:.13em;color:var(--dim)}
+nav{display:flex;align-items:center;gap:24px}nav a{text-decoration:none;color:#d4d4d8;font:11px var(--mono);letter-spacing:.1em}nav a:hover{color:var(--orange)}
+.menu-btn{display:none;background:none;color:white;border:1px solid var(--line);padding:9px 12px;font-size:20px}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 20px;text-decoration:none;text-transform:uppercase;letter-spacing:.1em;font:700 11px var(--mono);border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--orange);color:#090909}.btn-primary:hover{background:var(--orange2)}
+.btn-outline{border-color:#444;background:#111;color:#fff}.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);padding:9px 0;background:#0b0b0b;color:var(--muted);font:10px var(--mono);letter-spacing:.16em}
+.ticker span{color:var(--orange);padding:0 25px}
+.hero{min-height:650px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(7,7,7,.78) 0%,rgba(7,7,7,.38) 48%,rgba(7,7,7,.12) 100%),linear-gradient(0deg,rgba(7,7,7,.48) 0%,transparent 55%),url('Lift Taxi Banner.jpg') center center/cover no-repeat}
+.hero-inner{padding:90px 0 70px}.eyebrow{color:var(--orange);font:11px var(--mono);letter-spacing:.17em;text-transform:uppercase;margin-bottom:18px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.98}
+h1{font-size:clamp(58px,9vw,112px);max-width:800px;letter-spacing:.01em;margin-bottom:22px}h1 em{color:var(--orange);font-style:normal}
+.hero p{max-width:560px;color:#d4d4d8;font-size:16px;margin-bottom:28px}.actions{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);max-width:850px;margin-top:62px;border:1px solid var(--line);background:#0b0b0bd9}
+.stat{padding:17px 20px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{display:block;color:var(--orange);font:27px var(--display)}.stat span{font:9px var(--mono);letter-spacing:.1em;color:var(--muted)}
+section{padding:88px 0;border-bottom:1px solid var(--line)}.section-head{margin-bottom:38px}.section-head h2{font-size:clamp(42px,6vw,68px);margin:7px 0 14px}.section-head p{max-width:650px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);padding:25px;transition:.2s}.card:hover{border-color:#555}.card-icon{width:42px;height:42px;display:grid;place-items:center;background:#21140e;color:var(--orange);font-size:21px;margin-bottom:22px}.card h3{font-size:27px;margin-bottom:10px}.card p{color:var(--muted);font-size:14px}.tag{font:10px var(--mono);letter-spacing:.12em;color:var(--orange);margin-bottom:10px}
+.booking-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;align-items:start}.booking-note{background:linear-gradient(145deg,#1a100b,#101010);border:1px solid #392317;padding:30px}.booking-note h3{font-size:35px;margin-bottom:15px}.booking-note p,.booking-note li{color:var(--muted);font-size:14px}.booking-note ul{padding-left:19px;margin-top:18px}.booking-note li{margin:8px 0}
+form{background:var(--card);border:1px solid var(--line);padding:28px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font:10px var(--mono);letter-spacing:.1em;color:#d4d4d8}input,select,textarea{width:100%;background:#090909;border:1px solid #363636;color:white;padding:13px;font:14px var(--body);border-radius:0}input:focus,select:focus,textarea:focus{outline:1px solid var(--orange);border-color:var(--orange)}textarea{min-height:85px;resize:vertical}form button{width:100%;margin-top:18px}.hint{font-size:11px;color:var(--dim);margin-top:12px}
+.vehicle{min-height:220px;display:flex;flex-direction:column;justify-content:space-between}.vehicle .type{font:10px var(--mono);color:var(--orange);letter-spacing:.13em}.vehicle h3{font-size:32px}.vehicle p{margin-top:10px}
+.rate-note{padding:20px;border:1px dashed #60402e;color:var(--muted);font-size:13px;margin-top:20px}.rate-note strong{color:white}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.about-visual{min-height:350px;background:#f7eee5;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}.about-visual img{display:block;width:100%;height:100%;max-height:620px;object-fit:contain}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.contact-card{border:1px solid var(--line);background:var(--card);padding:22px}.contact-card b{display:block;font:22px var(--display);margin:8px 0}.contact-card span{font:10px var(--mono);color:var(--orange);letter-spacing:.12em}
+footer{padding:30px 0;color:var(--dim);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:850px){nav{gap:13px}nav a{font-size:9px}.grid{grid-template-columns:repeat(2,1fr)}.booking-wrap,.about{grid-template-columns:1fr}.hero{min-height:600px}}
+@media(max-width:650px){.container{width:min(100% - 28px,1180px)}.nav{min-height:68px}.menu-btn{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#080808;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}nav a{font-size:11px}.hero{min-height:620px}.hero-inner{padding:65px 0}.stats{grid-template-columns:repeat(2,1fr);margin-top:42px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}section{padding:65px 0}.grid,.contact-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}form{padding:20px}.booking-note{padding:23px}h1{font-size:62px}}
+
+.ownership-card{margin:22px 0;padding:22px;border:1px solid var(--line);background:#141414}.ownership-card h3{font-size:22px;margin:10px 0}.ownership-card p{margin:8px 0;color:var(--muted)}.ownership-card ol{margin:6px 0 12px 22px;color:var(--muted);line-height:1.9}
+/* Knowledge portal additions */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tab{background:#141414;border:1px solid #333;color:#aaa;padding:10px 16px;font:10px var(--mono);letter-spacing:.1em;cursor:pointer}
+.tab.active{background:var(--orange);border-color:var(--orange);color:#080808;font-weight:700}
+.sop-panel{display:grid;grid-template-columns:2fr 1fr;gap:25px;background:#141414;border:1px solid var(--line);padding:28px;margin-bottom:18px}
+.sop-coverage{border-left:1px solid var(--line);padding-left:24px}.pct{font:58px var(--display);color:var(--orange)}
+.calc-wrapper{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.calc-output{background:#1b100a;border:1px solid var(--orange);padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:260px}
+.payable-amount{font:clamp(38px,6vw,58px) var(--display);color:var(--orange);margin:14px 0;overflow-wrap:anywhere}
+.portal-link{display:inline-block;margin-top:8px}
+@media(max-width:760px){.sop-panel,.calc-wrapper{grid-template-columns:1fr}.sop-coverage{border-left:0;border-top:1px solid var(--line);padding:18px 0 0}}
+
+
+.input-group{margin-bottom:14px}
+#registration form,.reg-form{background:var(--card);border:1px solid var(--line);padding:26px}
+#promotions .card,#stories .card{min-height:190px}
+
+
+/* Fleet vehicle list additions */
+.fleet-list-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.fleet-modal{display:none;position:fixed;inset:0;z-index:100;background:#000c;padding:24px;overflow:auto;align-items:center;justify-content:center}
+.fleet-modal.open{display:flex}
+.fleet-modal-panel{width:min(1150px,100%);max-height:90vh;overflow:auto;background:#101010;border:1px solid var(--orange);padding:24px;position:relative}
+.fleet-modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.fleet-modal-head h3{font-size:30px}
+.fleet-close{background:#222;color:#fff;border:1px solid #555;padding:8px 14px;cursor:pointer;font:12px var(--mono)}
+.fleet-table-wrap{overflow:auto;max-height:68vh;border:1px solid var(--line)}
+.fleet-table{width:100%;border-collapse:collapse;min-width:680px;font-size:13px}
+.fleet-table th,.fleet-table td{padding:10px 12px;border:1px solid #303030;text-align:left;white-space:nowrap}
+.fleet-table th{position:sticky;top:0;background:#25150e;color:var(--orange);font:11px var(--mono);letter-spacing:.06em}
+.fleet-table tbody tr:nth-child(even){background:#181818}
+.fleet-table tbody tr:hover{background:#24201d}
+@media(max-width:650px){.fleet-modal{padding:10px}.fleet-modal-panel{padding:14px}.fleet-modal-head h3{font-size:23px}}
+
+/* Featured weekday promotion */
+.weekday-promo{position:relative;overflow:hidden;margin:0 0 28px;padding:clamp(25px,4vw,44px);border:1px solid #a94712;border-radius:4px;background:radial-gradient(circle at 88% 15%,#71300f 0,transparent 36%),linear-gradient(120deg,#241007 0%,#17100d 58%,#101010 100%);box-shadow:0 14px 38px #0008}
+.weekday-promo:before{content:"15%";position:absolute;right:5%;top:50%;transform:translateY(-50%);font:clamp(70px,13vw,150px) var(--display);line-height:1;color:#ff702e20;pointer-events:none}
+.weekday-promo .promo-kicker{position:relative;color:#ff9a64;font:700 12px var(--mono);letter-spacing:.2em;text-transform:uppercase;margin-bottom:13px}
+.weekday-promo h3{position:relative;max-width:760px;font:clamp(30px,5vw,54px) var(--display);line-height:1.08;letter-spacing:.015em;color:#fff;margin-bottom:14px}
+.weekday-promo h3 strong{color:#ff702e;font-weight:400}
+.weekday-promo p{position:relative;max-width:720px;color:#f1e5df;font:500 clamp(15px,2vw,19px)/1.7 var(--body)}
+.weekday-promo .promo-time{display:inline-block;position:relative;margin-top:20px;padding:10px 15px;border:1px solid #a94712;background:#120b08;color:#ffb28c;font:700 12px var(--mono);letter-spacing:.08em}
+@media(max-width:650px){.weekday-promo{padding:24px 20px}.weekday-promo:before{right:3%;top:20%;transform:none;font-size:78px}.weekday-promo h3{max-width:90%}}
+
+</style>
+<style>
+@media(max-width:650px){.hero{background-position:center center;background-size:auto 100%;background-color:#070707}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><img class="brand-logo" src="Lift Logo.jpg" alt="LIFT TAXI logo"></a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+<nav id="navMenu"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#vehicles">VEHICLES</a><a href="#rates">RATES</a><a href="#about">ABOUT</a><a href="#systems">SYSTEMS</a><a href="#promotions">OFFERS</a><a href="#sop">SOP</a><a href="#registration">JOIN FLEET</a><a href="#packages">PACKAGES</a><a href="#dispute">CALCULATOR</a><a href="#contact">CONTACT</a><a class="btn btn-primary" href="#trial">BOOK TRIAL</a></nav>
+</div></header>
+<div class="ticker">LIFT TAXI <span>◆</span> RS. 175 PER KM <span>◆</span> WAITING: RS. 840 PER HOUR <span>◆</span> AIRPORT TRANSFERS <span>◆</span> CALL 011 268 8688 <span>◆</span></div>
+<main>
+<section class="hero" id="home"><div class="container hero-inner">
+<div class="eyebrow">LIFT HOLDINGS (PVT) LTD · TAXI &amp; TRANSPORT</div>
+<h1>MOVE WITH<br><em>CONFIDENCE.</em></h1>
+<p>Reliable rides for everyday journeys, business travel and airport transfers. Tell us where you need to go — we'll help you get there.</p>
+<div class="actions"><a class="btn btn-primary" href="#booking">BOOK YOUR RIDE ↗</a><a class="btn btn-outline" href="tel:0112688688">CALL 011 268 8688</a></div>
+<div class="stats"><div class="stat"><b>24/7</b><span>BOOKING ENQUIRIES</span></div><div class="stat"><b>SAFE</b><span>TRAVEL FOCUS</span></div><div class="stat"><b>FAST</b><span>BOOKING REQUESTS</span></div><div class="stat"><b>LIFT</b><span>YOUR TRAVEL PARTNER</span></div></div>
+</div></section>
+<section id="services"><div class="container"><div class="section-head"><div class="eyebrow">01 / WHAT WE DO</div><h2>OUR SERVICES</h2><p>Transport solutions for your daily travel, special trips and business requirements.</p></div>
+<div class="grid">
+<article class="card"><div class="card-icon">↗</div><div class="tag">01 / CITY TRAVEL</div><h3>LOCAL RIDES</h3><p>Convenient point-to-point transport for errands, appointments, shopping and everyday journeys.</p></article>
+<article class="card"><div class="card-icon">✈</div><div class="tag">02 / AIRPORT</div><h3>AIRPORT TRANSFERS</h3><p>Plan your airport pickup or drop-off in advance and share your flight and luggage details.</p></article>
+<article class="card"><div class="card-icon">◷</div><div class="tag">03 / PRIVATE HIRE</div><h3>HOURLY &amp; DAILY</h3><p>Arrange a vehicle for business visits, family outings, tours and longer journeys.</p></article>
+</div></div></section>
+<section id="booking"><div class="container"><div class="section-head"><div class="eyebrow">02 / RESERVE A VEHICLE</div><h2>BOOK YOUR RIDE</h2><p>Complete the details below. Your booking request will be prepared as a WhatsApp message for you to send to LIFT TAXI.</p></div>
+<div class="booking-wrap"><aside class="booking-note"><div class="tag">SIMPLE. DIRECT. CONVENIENT.</div><h3>YOUR NEXT RIDE STARTS HERE.</h3><p>Enter your journey information and send the request through WhatsApp. Our team can then confirm availability and the fare with you.</p><ul><li>Pickup and drop-off locations</li><li>Preferred travel date and time</li><li>Vehicle and passenger details</li><li>Special instructions, if any</li></ul></aside>
+<form id="bookingForm">
+<div class="form-grid">
+<div class="field"><label for="customer">YOUR NAME *</label><input id="customer" name="customer" required="" placeholder="Full name"></div>
+<div class="field"><label for="phone">PHONE NUMBER *</label><input id="phone" name="phone" required="" type="tel" placeholder="+94 7X XXX XXXX"></div>
+<div class="field full"><label for="pickup">PICKUP LOCATION *</label><input id="pickup" name="pickup" required="" placeholder="Where should we pick you up?"></div>
+<div class="field full"><label for="dropoff">DROP-OFF LOCATION *</label><input id="dropoff" name="dropoff" required="" placeholder="Where are you going?"></div>
+<div class="field"><label for="travelDate">TRAVEL DATE *</label><input id="travelDate" name="travelDate" type="date" required=""></div>
+<div class="field"><label for="travelTime">PICKUP TIME *</label><input id="travelTime" name="travelTime" type="time" required=""></div>
+<div class="field"><label for="vehicle">VEHICLE TYPE</label><select id="vehicle" name="vehicle"><option>Any available vehicle</option><option>Car</option><option>Mini / Sedan</option><option>SUV</option><option>Van</option></select></div>
+<div class="field"><label for="passengers">PASSENGERS</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></div>
+<div class="field full"><label for="notes">ADDITIONAL DETAILS</label><textarea id="notes" name="notes" placeholder="Flight number, return trip, luggage or other requests"></textarea></div>
+</div>
+<button class="btn btn-primary" type="submit">SEND BOOKING REQUEST VIA WHATSAPP ↗</button>
+<p class="hint">Sending a request does not confirm a booking. Fare and vehicle availability must be confirmed by LIFT TAXI.</p>
+</form></div></div></section>
+<section id="vehicles"><div class="container"><div class="section-head"><div class="eyebrow">03 / OUR FLEET</div><h2>CHOOSE YOUR RIDE</h2><p>Vehicle categories can be updated to match the fleet operated by your company.</p></div>
+<div class="grid">
+<article class="card vehicle"><div><div class="type">01 / EVERYDAY</div><h3>CAR</h3><p>Comfortable travel for individuals, couples and small groups.</p></div></article>
+<article class="card vehicle"><div><div class="type">02 / EXTRA SPACE</div><h3>SUV</h3><p>More room for passengers and luggage on longer journeys.</p></div></article>
+<article class="card vehicle"><div><div class="type">03 / GROUP TRAVEL</div><h3>VAN</h3><p>A practical option for families, groups and airport transfers.</p></div></article>
+</div></div>
+<div class="fleet-list-actions">
+<button class="btn btn-primary" type="button" data-open-fleet="ownFleetModal">OWN VEHICLE LIST</button>
+<button class="btn btn-outline" type="button" data-open-fleet="thirdFleetModal">3RD PARTY VEHICLE LIST</button>
+</div>
+</section>
+
+<div class="fleet-modal" id="ownFleetModal" role="dialog" aria-modal="true" aria-labelledby="ownFleetTitle">
+ <div class="fleet-modal-panel"><div class="fleet-modal-head"><h3 id="ownFleetTitle">OWN VEHICLE LIST</h3><button class="fleet-close" type="button" data-close-fleet="">✕ CLOSE</button></div>
+ <div class="fleet-table-wrap">
+<table class="fleet-table"><thead><tr><th>Cab No</th><th>Vehicle No.</th><th>Vehicle Model</th><th>Color</th><th>Driver</th></tr></thead>
+<tbody><tr><td>2</td><td>CAE1216</td><td>Prius 3rd gen</td><td>white</td><td>Repair</td></tr><tr><td>3</td><td>CAE1217</td><td>Prius 3rd gen</td><td>white</td><td>Priyankara</td></tr><tr><td>4</td><td>CAE3821</td><td>Prius 3rd gen</td><td>white</td><td>Senarathna</td></tr><tr><td>7</td><td>CAE4781</td><td>Prius 3rd gen</td><td>white</td><td>Chandrasiri</td></tr><tr><td>16</td><td>CAK3951</td><td>Prius 3rd gen</td><td>white</td><td>Duminda</td></tr><tr><td>17</td><td>CAK4001</td><td>Prius 3rd gen</td><td>white</td><td>Amarasena</td></tr><tr><td>23</td><td>CAK5475</td><td>Axio</td><td>wine red</td><td>Repair</td></tr><tr><td>33</td><td>CAK5561</td><td>Axio</td><td>white</td><td>Prabath</td></tr><tr><td>38</td><td>CAK5563</td><td>Axio</td><td>white</td><td>Piyananda</td></tr><tr><td>43</td><td>CAU4406</td><td>Axio</td><td>brown</td><td>—</td></tr><tr><td>44</td><td>CAU4407</td><td>Axio</td><td>white</td><td>—</td></tr><tr><td>45</td><td>CAU4597</td><td>Axio</td><td>white</td><td>N S Kumara</td></tr><tr><td>47</td><td>CAU4594</td><td>Axio</td><td>white</td><td>Tharindu</td></tr><tr><td>48</td><td>CAU4601</td><td>Axio</td><td>brown</td><td>Harsha</td></tr><tr><td>50</td><td>CAU4610</td><td>Axio</td><td>brown</td><td>Rexton</td></tr><tr><td>51</td><td>CBU3270</td><td>Raize</td><td>white</td><td>Positha</td></tr><tr><td>52</td><td>CBT4061</td><td>Rocky</td><td>white</td><td>Pushpakumara</td></tr><tr><td>53</td><td>CBU3274</td><td>Raize</td><td>beige</td><td>Wimalasooriya</td></tr><tr><td>54</td><td>CCB0899</td><td>Raize</td><td>white</td><td>Sujeewa</td></tr><tr><td>96</td><td>CAU7074</td><td>Vezel</td><td>white</td><td>Pubudu</td></tr><tr><td>97</td><td>CAU7076</td><td>Vezel</td><td>white</td><td>Muaas</td></tr><tr><td>98</td><td>CAU4268</td><td>Vezel</td><td>blue</td><td>Shanaka</td></tr><tr><td>99</td><td>CAU4267</td><td>Vezel</td><td>white</td><td>Jayalath</td></tr><tr><td>100</td><td>CAU1941</td><td>Vezel</td><td>silver</td><td>—</td></tr><tr><td>500</td><td>ND0326</td><td>KDH</td><td>white</td><td>Wimalasooriya/Pushpakumara</td></tr></tbody></table></div></div>
+</div>
+<div class="fleet-modal" id="thirdFleetModal" role="dialog" aria-modal="true" aria-labelledby="thirdFleetTitle">
+ <div class="fleet-modal-panel"><div class="fleet-modal-head"><h3 id="thirdFleetTitle">3RD PARTY VEHICLE LIST</h3><button class="fleet-close" type="button" data-close-fleet="">✕ CLOSE</button></div>
+ <div class="fleet-table-wrap">
+<table class="fleet-table"><thead><tr><th>Cab No</th><th>Make</th><th>Vehicle Model</th><th>Color</th><th>Vehicle No.</th><th>Driver / Contact Person</th><th>Location</th><th>Phone</th><th>Fleet Type</th></tr></thead>
+<tbody><tr><td>1</td><td>Toyota</td><td>Prius 20</td><td>Silver</td><td>KX 3732</td><td>Ishwan</td><td>Kotikawatta</td><td>777462472</td><td>LIFT</td></tr><tr><td>2</td><td>Toyota</td><td>Premio</td><td>Perl White</td><td>KX 0749</td><td>Mr. Chamillka</td><td>Baththaramulla</td><td>712268806</td><td>LIFT</td></tr><tr><td>3</td><td>Toyota</td><td>Axio</td><td>Dark Blue</td><td>KP 7680</td><td>Mr. Aslam</td><td>Mattakkuliya</td><td>759312813</td><td>LIFT</td></tr><tr><td>4</td><td>Toyota</td><td>Yaris</td><td>Dark Gray</td><td>CBM 8310</td><td>Manjula Ranathunga</td><td>Kiribathgoda</td><td>772245265</td><td>LIFT</td></tr><tr><td>5</td><td>Toyota</td><td>Axio Hybrid</td><td>Light Blue</td><td>KY 4080</td><td>J P Abegoda</td><td>Boralasgamuwa</td><td>722810140</td><td>LIFT</td></tr><tr><td>6</td><td>Honda</td><td>Vezel</td><td>White</td><td>CAC 9129</td><td>Noor Irfan</td><td>Colombo 15</td><td>761611474</td><td>LIFT</td></tr><tr><td>7</td><td>Toyota</td><td>Prius 30</td><td>Red</td><td>CAB 2070</td><td>Tharanga Sandaruwan</td><td>—</td><td>751777222</td><td>LIFT</td></tr><tr><td>8</td><td>MG</td><td>ZX</td><td>White</td><td>CBC-3995</td><td>E Premadasa</td><td>Katunayake</td><td>774076868</td><td>LIFT</td></tr><tr><td>9</td><td>Datsun</td><td>GO</td><td>Red</td><td>—</td><td>—</td><td>—</td><td>—</td><td>CITY LIFT</td></tr><tr><td>12</td><td>Toyota</td><td>Axio Hybrid</td><td>Perl White</td><td>CBF 4150</td><td>Mr. K W D Jayasekara</td><td>Nugegoda</td><td>—</td><td>LIFT</td></tr><tr><td>11</td><td>Toyota</td><td>Premio</td><td>Perl White</td><td>CAG 6772</td><td>R I Sandalal</td><td>Angoda</td><td>770620552</td><td>LIFT</td></tr><tr><td>12</td><td>Toyota</td><td>Axio Hybrid</td><td>Sky Blue</td><td>CAQ 9345</td><td>Janaka</td><td>Thalawathugoda</td><td>750283413</td><td>LIFT</td></tr><tr><td>13</td><td>Suzuki</td><td>Spacia</td><td>Light Green</td><td>CBA-7466</td><td>P H T DE Silva</td><td>Makola</td><td>703667434</td><td>CITY LIFT</td></tr><tr><td>14</td><td>Suzuki</td><td>Evary</td><td>White</td><td>PG-4331</td><td>M Anura Kumara</td><td>Colombo 15</td><td>721304820</td><td>Mini Van</td></tr><tr><td>15</td><td>Toyota</td><td>Prius</td><td>Dark Gray</td><td>CAA 8990</td><td>B K C M Perera</td><td>Kirulapana</td><td>779197627</td><td>LIFT</td></tr><tr><td>16</td><td>Toyota</td><td>Prius</td><td>Silver</td><td>CAB 6853</td><td>C D S Karunayake</td><td>Orugodawatta</td><td>769618131</td><td>LIFT</td></tr><tr><td>17</td><td>Toyota</td><td>Axio Normal</td><td>Dark Gray</td><td>KJ 1958</td><td>P M S S Banda</td><td>Nawala</td><td>773972726</td><td>LIFT</td></tr><tr><td>18</td><td>Toyota</td><td>Premio</td><td>Maroon</td><td>KU 2642</td><td>Mr. C R Munasinghe</td><td>Kelaniya</td><td>—</td><td>LIFT</td></tr><tr><td>19</td><td>Datsun</td><td>GO</td><td>Ruby</td><td>CAV 3095</td><td>Danushka</td><td>Kolonnawa</td><td>—</td><td>CITY LIFT</td></tr><tr><td>20</td><td>Toyota</td><td>Prius</td><td>White</td><td>CAN 4923</td><td>Chamith Roshan</td><td>Rathmalana</td><td>—</td><td>LIFT</td></tr><tr><td>21</td><td>Honda</td><td>Fit Shuttle</td><td>Silvar</td><td>CAE 0354</td><td>Dinusha</td><td>Baththaramulla</td><td>779761639</td><td>—</td></tr><tr><td>22</td><td>Toyota</td><td>KDH-223</td><td>White</td><td>NE 3396</td><td>Priyantha</td><td>Katunayake</td><td>7779788144</td><td>VAN</td></tr><tr><td>23</td><td>Mitsubishi</td><td>Rosa</td><td>Red</td><td>NB 9581</td><td>—</td><td>Ambalangoda</td><td>777136316</td><td>BUS</td></tr><tr><td>24</td><td>Suzuki</td><td>Wagon R</td><td>Brown</td><td>CBD 8508</td><td>Sameera Rathnayake</td><td>Baththaramulla</td><td>719407130</td><td>CITY LIFT</td></tr><tr><td>25</td><td>Nissan</td><td>Xtrail</td><td>White</td><td>CAQ 0347</td><td>K B K L Perera</td><td>Piliyandala</td><td>766324075</td><td>LIFT XL</td></tr><tr><td>26</td><td>Toyota</td><td>Hiace Dolphin</td><td>White</td><td>GJ 7738</td><td>Mr. Chandana</td><td>Wellampitiya</td><td>763082218</td><td>van 12</td></tr><tr><td>27</td><td>Toyota</td><td>Town Ace</td><td>White</td><td>PD 2882</td><td>Mr. Darshana</td><td>Katunayake</td><td>772329076</td><td>van 7</td></tr><tr><td>28</td><td>Nissan</td><td>E 25</td><td>Silver</td><td>NB 4818</td><td>Mr. Amila Vithanage</td><td>Kelaniya</td><td>772329076</td><td>VAN 8</td></tr><tr><td>29</td><td>Toyota</td><td>Prius</td><td>Black</td><td>CAP 0249</td><td>Mr. Vinkson</td><td>Ja Ela</td><td>779043257</td><td>LIFT</td></tr><tr><td>30</td><td>Toyota</td><td>Prius</td><td>Silver</td><td>CAS 3511</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>31</td><td>Toyota</td><td>KDH 223</td><td>White</td><td>NC 7528</td><td>Mr. Alahakoon</td><td>Kandy</td><td>—</td><td>—</td></tr><tr><td>32</td><td>Toyota</td><td>KDH 220</td><td>White</td><td>PI 8348</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>33</td><td>Honda</td><td>Vezel</td><td>Blue</td><td>CAB 2450</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>34</td><td>Toyota</td><td>Vitz</td><td>Black</td><td>CBK 7993</td><td>S K R Saminda</td><td>Kelaniya</td><td>718502917</td><td>CITY LIFT</td></tr><tr><td>35</td><td>Toyota</td><td>KDH-220</td><td>White</td><td>PC 5670</td><td>Ruwan Kumara</td><td>Katunayake</td><td>776650540</td><td>VAN</td></tr><tr><td>36</td><td>Toyota</td><td>Prius</td><td>Black</td><td>KP 4676</td><td>Illangarathne</td><td>Weliweriya</td><td>715785101</td><td>LIFT</td></tr><tr><td>37</td><td>Suzuki</td><td>Wagon R</td><td>Light Blue</td><td>CBO 8164</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>38</td><td>Suzuki</td><td>Wagon R</td><td>Black</td><td>CBC 4494</td><td>Jayantha</td><td>Kirillawela</td><td>714414317</td><td>—</td></tr><tr><td>39</td><td>Honda</td><td>Vezel</td><td>Red</td><td>CAR 0043</td><td>Vihanga Perera</td><td>Wattala</td><td>774053667</td><td>LIFT</td></tr><tr><td>40</td><td>Suzuki</td><td>Wagon R</td><td>White</td><td>CAY 4479</td><td>A W Jayasundara</td><td>Welisara</td><td>771766990</td><td>CITY LIFT</td></tr><tr><td>41</td><td>Toyota</td><td>Raize</td><td>White</td><td>CBX 9566</td><td>Sisira Kumara</td><td>Moratuwa</td><td>711559577</td><td>—</td></tr><tr><td>42</td><td>Hyundai</td><td>I10</td><td>Blue</td><td>CAJ 0279</td><td>Chathuranga</td><td>Rajagiriya</td><td>7019006290</td><td>—</td></tr><tr><td>43</td><td>Micro</td><td>Glory</td><td>White</td><td>CAS-5601</td><td>Sapar amadu</td><td>Kelaniya</td><td>777402553</td><td>CAR 7 SEAT</td></tr><tr><td>44</td><td>Nissan</td><td>Magnite</td><td>Gray</td><td>CBS-5925</td><td>Ranjith Kulathunga</td><td>Mulleriyawa</td><td>764802302</td><td>LIFT</td></tr><tr><td>45</td><td>Suzuki</td><td>Evary</td><td>White</td><td>CBY-0239</td><td>Niickalson</td><td>Colombo 13</td><td>772616258</td><td>Mini Van</td></tr><tr><td>46</td><td>Toyota</td><td>CR 52</td><td>White</td><td>JM-8046</td><td>De mel Duminda</td><td>Narahenpita</td><td>718302712</td><td>Mini Van</td></tr><tr><td>47</td><td>Toyota</td><td>Hiace</td><td>Grey</td><td>NE-4641</td><td>S D Dimuthu Nishantha</td><td>Kelaniya</td><td>771247851</td><td>VAN</td></tr><tr><td>48</td><td>Toyota</td><td>Yaris</td><td>Silver</td><td>CBO-6434</td><td>Sachith Vithanage</td><td>Eheliyagoda</td><td>716414342</td><td>CITY LIFT</td></tr></tbody></table></div></div>
+</div>
+
+<section id="rates"><div class="container"><div class="section-head"><div class="eyebrow">04 / CLEAR COMMUNICATION</div><h2>TAXI RATES</h2><p>Our standard rate is <strong style="color:white">LKR 175 per kilometre</strong>. Waiting time is <strong style="color:white">LKR 840 per hour</strong>. Please confirm the final fare when booking, especially for packages or special journeys.</p></div>
+<div class="grid"><article class="card"><div class="tag">DISTANCE RATE</div><h3>LKR 175 / KM</h3><p>Standard charge per kilometre travelled.</p></article><article class="card"><div class="tag">WAITING TIME</div><h3>LKR 840 / HOUR</h3><p>Waiting charge calculated per hour.</p></article><article class="card"><div class="tag">SPECIAL JOURNEYS</div><h3>ASK FOR A QUOTE</h3><p>Airport transfers, packages and special trips may require a separate quotation.</p></article></div>
+<div class="rate-note"><strong>Rate information:</strong> LKR 175 per kilometre and LKR 840 per hour of waiting, as provided by LIFT TAXI. Confirm the applicable fare and any additional charges with the company before travel.</div>
+<div style="text-align:center;margin-top:22px"><a href="file://gm2/d/LIFT_TAXI_Knowledge_Portal/Lift_Taxi_Fare_Calculator_Logo.html">MORE</a></div>
+</div></section>
+<section id="about"><div class="container about"><div><div class="eyebrow">05 / WHO WE ARE</div><h2 class="section-heading">FROM JOURNEYS.<br><span style="color:var(--orange)">TO GENERATIONS.</span></h2><p style="color:var(--muted);margin:18px 0">Lift Holdings (Pvt) Ltd was established in August 1993, originally operating as Namdo Tours. Built on a long-standing Sri Lankan transport heritage, Lift Holdings connects people with professional transport solutions that make travel convenient, simple and easy. Our service mantra, <strong style="color:white">“Click – Book – Ride”</strong>, reflects our commitment to quality service, dependable transport and useful technology.</p>
+<p style="color:var(--muted);margin:14px 0">Proudly operated by Sri Lankans, Lift aims to bring Sri Lankan travel management to the forefront of the global technology trade. We support local drivers, passengers and communities by promoting service quality, skills development and knowledge sharing. Our growing network comprises more than 250 vehicle operators and over 100 support staff.</p>
+<p style="color:var(--muted);margin:14px 0">The Lift App is intended to make requesting and paying for rides easy with a few taps. Official Apple App Store and Google Play Store download links can be added once the store URLs are supplied.</p>
+<div class="ownership-card"><div class="tag">COMPANY OWNERSHIP &amp; LEADERSHIP</div><h3>LEADERSHIP</h3><p><strong>Chairman:</strong> Mr. Deepalal Wijerathne</p><p><strong>Directors:</strong></p><ol><li>Miss Shenuki Wijerathne</li><li>Mr. Nishith Wijerathne</li></ol><p class="hint">Lift Holdings (Pvt) Ltd</p></div>
+<a class="btn btn-outline" href="#booking">MAKE AN ENQUIRY</a></div><div class="about-visual"><img src="Lift_History.jpg" alt="LIFT Taxi — From Journeys to Generations"></div></div></section>
+<section id="contact"><div class="container"><div class="section-head"><div class="eyebrow">06 / GET IN TOUCH</div><h2>CONTACT LIFT TAXI</h2><p>Have a question or need to arrange a journey? Send a booking enquiry and our team can follow up.</p></div>
+<div class="contact-grid"><div class="contact-card"><span>TELEPHONE</span><b><a href="tel:0112688688" style="text-decoration:none">011 268 8688</a></b><p>Call LIFT TAXI for enquiries and bookings.</p></div><div class="contact-card"><span>WHATSAPP BOOKINGS</span><b><a href="https://wa.me/94772688688" target="_blank" rel="noopener" style="text-decoration:none">077 268 8688 ↗</a></b><p>Message us directly on WhatsApp.</p></div><div class="contact-card"><span>COMPANY</span><b>LIFT TAXI</b><p>Lift Holdings (Pvt) Ltd</p></div></div>
+</div></section>
+
+<section id="systems"><div class="container">
+<div class="section-head"><div class="eyebrow">07 / KNOWLEDGE PORTAL · SYSTEM</div><h2>SIX SYSTEMS. ONE FLEET.</h2><p>Quick access to LIFT TAXI's six operational systems.</p></div>
+<div class="grid">
+<article class="card"><div class="tag">GPS-110</div><h3>GPS</h3><p>Live fleet tracking and geofence dispatch console.</p><a class="card-link portal-link" href="http://www.gps110.org/Skins/DefaultIndex/?locale=cn&amp;back=true" target="_blank" rel="noopener">SYSTEM LINK →</a></article>
+<article class="card"><div class="tag">WEB-PUB</div><h3>WEB</h3><p>Public booking front-end for customer-facing hires.</p><a class="card-link portal-link" href="https://skotie.com/production/liftweb/home" target="_blank" rel="noopener">OPEN WEB SYSTEM →</a></article>
+<article class="card"><div class="tag">ADM-INT</div><h3>ADMIN PANEL</h3><p>Internal control for drivers, vehicles, rates and dispatch.</p><a class="card-link portal-link" href="https://lift-admin-web-778916440378.asia-southeast1.run.app/login" target="_blank" rel="noopener">SYSTEM LINK →</a></article>
+<article class="card"><div class="tag">COR-B2B</div><h3>CO-OPERATE PANEL</h3><p>Corporate accounts, contract hires and billing exports.</p><a class="card-link portal-link" href="https://corporate-frontend-493470281316.asia-southeast1.run.app/#/login" target="_blank" rel="noopener">SYSTEM LINK →</a></article>
+<article class="card"><div class="tag">SMS-TW</div><h3>SMS GATEWAY</h3><p>Customer SMS dispatch gateway and OTP delivery.</p><a class="card-link portal-link" href="https://sms.textware.lk/desktop.php" target="_blank" rel="noopener">SYSTEM LINK →</a></article>
+<article class="card"><div class="tag">REC-INT</div><h3>RECORDING SYSTEM</h3><p>Call recording vault for dispute verification.</p><a class="card-link portal-link" href="https://192.168.1.150:8089/login" target="_blank" rel="noopener">SYSTEM LINK →</a></article>
+</div>
+</div></section>
+
+<section id="promotions"><div class="container">
+<div class="section-head"><div class="eyebrow">08 / KNOWLEDGE PORTAL · PROMOTIONS</div><h2>ACTIVE OFFERS</h2><p>Promotional offers and campaign details.</p></div>
+<div class="weekday-promo" role="note" aria-label="Weekday taxi discount offer">
+  <div class="promo-kicker">LIFT TAXI · WEEKDAY SPECIAL</div>
+  <h3>YOUR WEEKDAY RIDE.<br><strong>15% OFF.</strong></h3>
+  <p>Use LIFT TAXI on weekdays between <strong>7:00 a.m. and 2:00 p.m.</strong> and enjoy a <strong>15% discount</strong> on your taxi service.</p>
+  <div class="promo-time">MONDAY – FRIDAY&nbsp; · &nbsp;7:00 AM – 2:00 PM</div>
+</div>
+<div class="tabs"><button class="tab active" type="button" data-promo="view">VIEW</button><button class="tab" type="button" data-promo="edit">EDIT</button></div>
+<p id="promoStatus" class="hint">VIEW MODE — Read-only preview of the current sample offers.</p>
+<div class="grid" id="promoCards">
+<article class="card promo-card"><div class="tag">AIRPORT · UNTIL 31 DEC 2026</div><h3>AIRPORT DROP — COLOMBO TO BIA</h3><p>Flat LKR 3,800 one-way, Colombo 01–15. Includes toll, parking and a 15-minute wait buffer. Confirm availability before booking.</p></article>
+<article class="card promo-card"><div class="tag">SCHOOL · TERM CONTRACT</div><h3>SCHOOL HIRE</h3><p>Monthly term-time school transport. GPS tracking and parent pickup/drop communication, subject to contract.</p></article>
+<article class="card promo-card"><div class="tag">DAY PACKAGE</div><h3>8-HOUR DAY PACKAGE</h3><p>LKR 9,500 sample package — 80 km included. Excess distance LKR 95/km. Confirm the current package terms before booking.</p></article>
+</div>
+<div id="promoEditor" class="card" style="display:none;margin-top:18px"><div class="tag">LOCAL DRAFT EDITOR</div><p>Use this area to draft offer text. Changes are not saved to a shared database or published online.</p><div class="field" style="margin-top:12px"><label for="promoDraft">PROMOTION DRAFT</label><textarea id="promoDraft" rows="5" placeholder="Enter your promotion title, price, validity and conditions"></textarea></div><button class="btn btn-outline" type="button" id="copyPromo" style="margin-top:12px">COPY DRAFT</button></div>
+</div></section>
+
+<section id="sop"><div class="container">
+<div class="section-head"><div class="eyebrow">09 / STANDARD OPERATING PROCEDURE</div><h2>THE LIFT SOP MANUAL</h2><p>Every hire should follow a consistent process: booking confirmation, pickup protocol, route discipline, customer communication, dispute escalation, payment handoff and end-of-shift reconciliation.</p></div>
+<div class="sop-panel"><div><div class="tag">OPERATIONAL STANDARD</div><h3 style="font-size:34px;margin:8px 0 12px">ONE STANDARD. EVERY JOURNEY.</h3><p style="color:var(--muted)">Drivers and dispatchers should follow the approved company SOP for every job. Keep the latest signed manual available to the operating team.</p><a class="btn btn-outline" href="https://y1est8xwaxt0-d.space-z.ai" target="_blank" rel="noopener" style="margin-top:18px">OPEN SOP MANUAL</a></div><div class="sop-coverage"><div class="tag">SOP COVERAGE</div><div class="pct">100%</div><p style="color:var(--muted);font-size:13px">Target: every active driver briefed and signed off against the current SOP revision.</p></div></div>
+<div class="grid"><article class="card"><div class="tag">01 / PICKUP</div><h3>PICKUP WINDOW</h3><p>Confirm pickup details and communicate delays promptly. Target arrival window: within 4 minutes of the agreed time where practical.</p></article><article class="card"><div class="tag">02 / DISPUTES</div><h3>ESCALATION</h3><p>Record the issue, preserve relevant trip details and escalate customer disputes to operations promptly.</p></article><article class="card"><div class="tag">03 / CLOSEOUT</div><h3>RECEIPT &amp; GPS AUDIT</h3><p>Issue a receipt for every hire and review GPS records for jobs flagged for investigation.</p></article></div>
+</div></section>
+
+<section id="registration"><div class="container">
+<div class="section-head"><div class="eyebrow">10 / KNOWLEDGE PORTAL · REGISTRATION</div><h2>JOIN THE FLEET</h2><p>Submit an initial driver or vehicle registration enquiry. Operations must verify all details and documents before approval.</p></div>
+<div class="tabs"><button class="tab active" type="button" data-reg="driver">DRIVER REGISTRATION</button><button class="tab" type="button" data-reg="vehicle">VEHICLE REGISTRATION</button></div>
+<form id="driverReg" class="reg-form"><div class="tag">DRIVER APPLICATION · PERSONAL DETAILS</div><div class="form-grid">
+<div class="field"><label>FULL NAME *</label><input name="Full name" required=""></div><div class="field"><label>GENDER *</label><select name="Gender" required=""><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select></div>
+<div class="field"><label>DATE OF BIRTH *</label><input name="Date of birth" type="date" required=""></div><div class="field"><label>MOBILE NUMBER *</label><input name="Mobile" type="tel" required=""></div>
+<div class="field full"><label>HOME ADDRESS *</label><input name="Home address" required=""></div><div class="field"><label>NIC NUMBER *</label><input name="NIC" required=""></div>
+</div><div class="tag" style="margin-top:22px">EMERGENCY CONTACT</div><div class="form-grid"><div class="field"><label>CONTACT NAME *</label><input name="Emergency contact name" required=""></div><div class="field"><label>RELATIONSHIP *</label><input name="Relationship" required=""></div><div class="field"><label>PHONE NUMBER *</label><input name="Emergency phone" type="tel" required=""></div></div>
+<div class="tag" style="margin-top:22px">BANK DETAILS — PAYOUTS</div><div class="form-grid"><div class="field"><label>BANK NAME *</label><input name="Bank name" required=""></div><div class="field"><label>BRANCH *</label><input name="Branch" required=""></div><div class="field"><label>ACCOUNT HOLDER *</label><input name="Account holder" required=""></div><div class="field"><label>ACCOUNT NUMBER *</label><input name="Account number" required=""></div></div>
+<div class="tag" style="margin-top:22px">DOCUMENTS TO ATTACH IN WHATSAPP</div><p class="hint">Profile photo, NIC front and back, driving licence front and back, and recent police clearance report. The website cannot attach these files automatically; add them in WhatsApp after it opens.</p>
+<button class="btn btn-primary" type="submit">SEND DRIVER APPLICATION VIA WHATSAPP</button></form>
+<form id="vehicleReg" class="reg-form" style="display:none"><div class="tag">VEHICLE APPLICATION</div><div class="form-grid"><div class="field"><label>PLATE NUMBER *</label><input name="Plate number" required=""></div><div class="field"><label>VEHICLE MODEL *</label><input name="Vehicle model" required=""></div><div class="field"><label>MANUFACTURE YEAR *</label><input name="Manufacture year" type="number" min="1950" max="2035" required=""></div><div class="field"><label>OWNER CONTACT *</label><input name="Owner contact" type="tel" required=""></div></div><button class="btn btn-primary" type="submit">SEND VEHICLE APPLICATION VIA WHATSAPP</button></form>
+<p class="hint">Applications are enquiries only. Do not send bank or identity information unless you are using the company's verified official channel.</p>
+</div></section>
+
+<section id="packages"><div class="container">
+<div class="section-head"><div class="eyebrow">11 / KNOWLEDGE PORTAL · PACKAGES</div><h2>HIRE PACKAGES</h2><p>Package examples are included in your supplied content. Confirm availability and current terms with LIFT TAXI.</p></div>
+<div class="grid"><article class="card"><div class="tag">AIRPORT DROP</div><h3>LKR 3,800</h3><p>Colombo 01–15 to BIA, one-way. The sample offer includes toll, parking, and a 15-minute wait buffer.</p></article><article class="card"><div class="tag">SCHOOL HIRE</div><h3>MONTHLY</h3><p>Term contract with planned routes and parent pickup/drop notifications, subject to agreement.</p></article><article class="card"><div class="tag">DAY PACKAGE</div><h3>LKR 9,500 / DAY</h3><p>8 hours and 80 km are included in the sample package. Excess distance: LKR 95/km.</p></article></div>
+<div class="rate-note"><strong>Standard rates:</strong> LKR 175 per km and LKR 840 per waiting hour, as provided for this website. Package pricing may differ; confirm the applicable offer before travel.</div>
+</div></section>
+
+<section id="dispute"><div class="container">
+<div class="section-head"><div class="eyebrow">12 / DISPUTE AMENDMENT</div><h2>AMENDED HIRE CALCULATOR</h2><p>Enter the agreed rate and original/approved portions. The amended amount updates automatically for a transparent calculation.</p></div>
+<div class="calc-wrapper"><div class="card"><div class="tag">STEP 1 · SET AGREED RATES</div><div class="form-grid">
+<div class="field"><label for="kmRate">PER KM RATE (LKR/KM)</label><input id="kmRate" type="number" min="0" step="1" value="175"></div>
+<div class="field"><label for="hrRate">WAITING PER HOUR (LKR/HR)</label><input id="hrRate" type="number" min="0" step="1" value="840"></div>
+</div><div class="tag" style="margin-top:24px">STEP 2 · ENTER HIRE DETAILS</div><div class="form-grid">
+<div class="field"><label for="baseKm">ORIGINAL KM</label><input id="baseKm" type="number" min="0" step="0.1" value="0"></div>
+<div class="field"><label for="approvedKm">APPROVED KM (EXTRA)</label><input id="approvedKm" type="number" min="0" step="0.1" value="0"></div>
+<div class="field"><label for="baseHr">WAITING HOURS</label><input id="baseHr" type="number" min="0" step="0.25" value="0"></div>
+<div class="field"><label for="approvedHr">APPROVED HOURS (EXTRA)</label><input id="approvedHr" type="number" min="0" step="0.25" value="0"></div>
+</div><button class="btn btn-outline" type="button" id="resetCalc" style="margin-top:18px">RESET HIRE INPUTS</button></div>
+<div class="calc-output"><div><div class="tag">STEP 3 · AMENDED AMOUNT PAYABLE</div><div class="payable-amount">LKR <span id="amendedTotal">0</span></div><p id="formulaBreakdown" style="color:var(--muted);font-size:13px;line-height:1.9">KM portion: 0 × 175 = 0<br>Waiting portion: 0 × 840 = 0</p></div><p class="hint">Formula: (Original KM + Approved KM) × KM rate + (Waiting hours + Approved hours) × hourly rate.</p></div></div>
+<p class="hint">Rates are editable for each calculation and are not saved. Use the rates agreed in the original hire contract for dispute assessments.</p>
+</div></section>
+
+<section id="stories"><div class="container">
+<div class="section-head"><div class="eyebrow">13 / CUSTOMER STORIES</div><h2>REAL HIRES. REAL RECEIPTS.</h2><p>Example case-study content from the supplied draft. Replace with verified customer stories and obtain permission before publishing names or identifiable details.</p></div>
+<div class="grid"><article class="card"><div class="tag">AIRPORT DROP</div><h3>MIDNIGHT AIRPORT TRANSFER</h3><p>A time-sensitive airport journey coordinated by dispatch with a vehicle location update and trip receipt.</p><div class="tag">DISPATCH COORDINATION</div></article><article class="card"><div class="tag">SCHOOL HIRE</div><h3>TERM-TIME SCHOOL TRANSPORT</h3><p>Planned routes and regular pickup/drop communication for a school transport arrangement.</p><div class="tag">ROUTE MANAGEMENT</div></article><article class="card"><div class="tag">DAY PACKAGE</div><h3>CORPORATE DAY HIRE</h3><p>A multi-stop business journey with distance reconciliation and a clear final fare breakdown.</p><div class="tag">CLEAR BILLING</div></article></div>
+</div></section>
+
+<section id="trial"><div class="container">
+<div class="section-head"><div class="eyebrow">14 / TRIAL HIRE</div><h2>BOOK A TRIAL HIRE.</h2><p>Send your details to request a trial hire. Operations must confirm availability and the fare.</p></div>
+<div class="booking-wrap"><aside class="booking-note"><div class="tag">THE LIFT STANDARD</div><h3>YOUR FIRST LIFT JOURNEY.</h3><p>Share your journey details and the team can follow up to confirm the service.</p><ul><li>Same-day requests are subject to availability</li><li>Agree the quote before pickup</li><li>Ask about GPS trip updates</li></ul></aside>
+<form id="trialForm"><div class="form-grid"><div class="field"><label>FULL NAME *</label><input name="Full name" required=""></div><div class="field"><label>MOBILE *</label><input name="Mobile" type="tel" required=""></div>
+<div class="field"><label>HIRE TYPE *</label><select name="Hire type" required=""><option value="">Choose hire type</option><option>Airport Drop</option><option>Airport Pickup</option><option>School Hire</option><option>Day Package</option><option>Corporate Shuttle</option><option>Custom</option></select></div>
+<div class="field"><label>DATE *</label><input name="Date" type="date" required=""></div><div class="field"><label>TIME *</label><input name="Time" type="time" required=""></div>
+<div class="field full"><label>PICKUP LOCATION *</label><input name="Pickup location" required=""></div><div class="field full"><label>NOTES</label><textarea name="Notes" placeholder="Destination, return journey, passengers or other details"></textarea></div></div>
+<button class="btn btn-primary" type="submit">SUBMIT TRIAL REQUEST VIA WHATSAPP</button><p class="hint">A request is not a confirmed booking. LIFT TAXI will need to confirm availability and price.</p></form></div>
+</div></section>
+
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> LIFT TAXI — Lift Holdings (Pvt) Ltd</span><span>YOUR JOURNEY, OUR PRIORITY.</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navMenu=document.getElementById('navMenu');
+menuBtn.addEventListener('click',()=>navMenu.classList.toggle('open'));
+navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navMenu.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('travelDate');dateInput.min=new Date().toISOString().split('T')[0];
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();if(!this.reportValidity())return;
+ const d=new FormData(this);
+ const message=[
+ 'LIFT TAXI - NEW BOOKING REQUEST','',
+ 'Name: '+d.get('customer'),'Phone: '+d.get('phone'),
+ 'Pickup: '+d.get('pickup'),'Destination: '+d.get('dropoff'),
+ 'Date: '+d.get('travelDate'),'Time: '+d.get('travelTime'),
+ 'Vehicle: '+d.get('vehicle'),'Passengers: '+d.get('passengers'),
+ 'Additional details: '+(d.get('notes')||'None'),'',
+ 'Please confirm availability and fare.'
+ ].join('\n');
+ window.open('https://wa.me/94772688688?text='+encodeURIComponent(message),'_blank','noopener');
+});
+
+// LIFT TAXI Knowledge Portal interactions
+function openWhatsApp(message){
+  window.open('https://wa.me/94772688688?text='+encodeURIComponent(message),'_blank','noopener');
+}
+function formToMessage(form,title){
+  const data=new FormData(form), lines=['LIFT TAXI - '+title,''];
+  for(const [key,value] of data.entries()) lines.push(key+': '+value);
+  lines.push('','Please review and confirm.'); return lines.join('\n');
+}
+document.querySelectorAll('[data-promo]').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('[data-promo]').forEach(x=>x.classList.toggle('active',x===btn));
+  const edit=btn.dataset.promo==='edit';
+  document.getElementById('promoStatus').textContent=edit?'EDIT MODE — Draft an offer below. This browser-only draft is not published or saved to a shared system.':'VIEW MODE — Read-only preview of the current sample offers.';
+  document.getElementById('promoEditor').style.display=edit?'block':'none';
+}));
+document.getElementById('copyPromo').addEventListener('click',()=>{
+  const v=document.getElementById('promoDraft').value;
+  if(!v.trim()){alert('Enter a promotion draft first.');return;}
+  if(navigator.clipboard?.writeText){navigator.clipboard.writeText(v).then(()=>alert('Draft copied.')).catch(()=>alert('Copy was blocked by the browser.'));}else{document.getElementById('promoDraft').select();alert('Please copy the selected text.');}
+});
+document.querySelectorAll('[data-reg]').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('[data-reg]').forEach(x=>x.classList.toggle('active',x===btn));
+  document.getElementById('driverReg').style.display=btn.dataset.reg==='driver'?'block':'none';
+  document.getElementById('vehicleReg').style.display=btn.dataset.reg==='vehicle'?'block':'none';
+}));
+['driverReg','vehicleReg','trialForm'].forEach(id=>{
+  const form=document.getElementById(id);
+  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;
+    const title=id==='driverReg'?'DRIVER REGISTRATION':id==='vehicleReg'?'VEHICLE REGISTRATION':'TRIAL HIRE REQUEST';
+    openWhatsApp(formToMessage(form,title));
+  });
+});
+function updateAmendedHire(){
+ const val=id=>Math.max(0,Number(document.getElementById(id).value)||0);
+ const kmRate=val('kmRate'),hrRate=val('hrRate'),baseKm=val('baseKm'),approvedKm=val('approvedKm'),baseHr=val('baseHr'),approvedHr=val('approvedHr');
+ const kmTotal=(baseKm+approvedKm)*kmRate,hrTotal=(baseHr+approvedHr)*hrRate,total=kmTotal+hrTotal;
+ const fmt=n=>n.toLocaleString('en-LK',{maximumFractionDigits:2});
+ document.getElementById('amendedTotal').textContent=fmt(total);
+ document.getElementById('formulaBreakdown').innerHTML=
+   'KM portion: ('+fmt(baseKm)+' + '+fmt(approvedKm)+') × '+fmt(kmRate)+' = '+fmt(kmTotal)+
+   '<br>Waiting portion: ('+fmt(baseHr)+' + '+fmt(approvedHr)+') × '+fmt(hrRate)+' = '+fmt(hrTotal);
+}
+['kmRate','hrRate','baseKm','approvedKm','baseHr','approvedHr'].forEach(id=>document.getElementById(id).addEventListener('input',updateAmendedHire));
+document.getElementById('resetCalc').addEventListener('click',()=>{
+ ['baseKm','approvedKm','baseHr','approvedHr'].forEach(id=>document.getElementById(id).value=0);updateAmendedHire();
+});
+updateAmendedHire();
+// Own and third-party fleet list dialogs
+document.querySelectorAll('[data-open-fleet]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const modal=document.getElementById(button.dataset.openFleet);
+    if(modal) modal.classList.add('open');
+  });
+});
+document.querySelectorAll('[data-close-fleet]').forEach(button=>{
+  button.addEventListener('click',()=>button.closest('.fleet-modal').classList.remove('open'));
+});
+document.querySelectorAll('.fleet-modal').forEach(modal=>{
+  modal.addEventListener('click',event=>{
+    if(event.target===modal) modal.classList.remove('open');
+  });
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape') document.querySelectorAll('.fleet-modal.open').forEach(modal=>modal.classList.remove('open'));
+});
+
+</script>
+
+<!--__pv:3__--><!--__pv:5__--></body></html>
